@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="1.css">
+</head>
+<body>
+    <div class="container">
+        <h1>sigh in</h1>
+        <form id="signform">
+            <div class="form-group">
+                <label for="name">Ismingiz</label>
+                <input type="text" id="username" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Emailingiz</label>
+                <input type="email"  id='email' required>
+            </div>
+            <div class="form-group">
+               <lable for="password">Password</lable>
+               <input type="password" id="password" required>
+                <div class="password-hint" id="password-Hint">
+                    Password ichida uzunligi 8 dan katta va kamida 1 ta kichk kamida 1 ta katta va kamida 1 ta belgi bo'lishi kerak
+                </div>
+                <spam class="error" id="passwordError"></spam>
+                <div class="password-kuch" id="password-Kuchi"></div>
+            </div>
+            <div class="form-group>">
+                <label for="password">Confirmpasssword</label>
+                <input type="password" id="Confirmpasssword" required>
+                <span id="ConfirmpassswordError" class="error">
+                </span>
+            </div>
+            <div class="form-group">
+                <button type="submit">signup</button>
+            </div>
+        </form>
+        <p id="message"></p>
+    </div>
+    <script src="2.js"></script>
+    <!-- <script src="1.js"></script> -->
+    
+</body>
+</html>
